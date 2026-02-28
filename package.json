@@ -1,0 +1,13 @@
+{
+  "name": "hindsight-pageindex-runtime",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup:local": "bash scripts/setup-pageindex-local.sh",
+    "start": "node server.mjs",
+    "test:index": "node scripts/test-index.mjs",
+    "test:query": "node scripts/test-query.mjs",
+    "ingest:workspace": "node scripts/ingest-workspace.mjs"
+  }
+}

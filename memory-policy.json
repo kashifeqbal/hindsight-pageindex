@@ -1,0 +1,17 @@
+{
+  "retention": {
+    "defaultTtlDays": 180,
+    "pii": "minimize",
+    "deleteOnRequest": true
+  },
+  "ingestion": {
+    "sources": ["chat"],
+    "dedupeWindowMinutes": 15,
+    "maxEventChars": 4000
+  },
+  "retrieval": {
+    "topK": 8,
+    "recencyBias": 0.25,
+    "minScore": 0.55
+  }
+}
